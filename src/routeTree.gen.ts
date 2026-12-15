@@ -10,33 +10,102 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as LeadershipRouteImport } from './routes/leadership'
+import { Route as ManufacturingPartnersRouteImport } from './routes/manufacturing-partners'
+import { Route as TherapySegmentsRouteImport } from './routes/therapy-segments'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LeadershipRoute = LeadershipRouteImport.update({
+  id: '/leadership',
+  path: '/leadership',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ManufacturingPartnersRoute = ManufacturingPartnersRouteImport.update({
+  id: '/manufacturing-partners',
+  path: '/manufacturing-partners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TherapySegmentsRoute = TherapySegmentsRouteImport.update({
+  id: '/therapy-segments',
+  path: '/therapy-segments',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/leadership': typeof LeadershipRoute
+  '/manufacturing-partners': typeof ManufacturingPartnersRoute
+  '/therapy-segments': typeof TherapySegmentsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/leadership': typeof LeadershipRoute
+  '/manufacturing-partners': typeof ManufacturingPartnersRoute
+  '/therapy-segments': typeof TherapySegmentsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/leadership': typeof LeadershipRoute
+  '/manufacturing-partners': typeof ManufacturingPartnersRoute
+  '/therapy-segments': typeof TherapySegmentsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/leadership'
+    | '/manufacturing-partners'
+    | '/therapy-segments'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/leadership'
+    | '/manufacturing-partners'
+    | '/therapy-segments'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/leadership'
+    | '/manufacturing-partners'
+    | '/therapy-segments'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  LeadershipRoute: typeof LeadershipRoute
+  ManufacturingPartnersRoute: typeof ManufacturingPartnersRoute
+  TherapySegmentsRoute: typeof TherapySegmentsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +117,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/leadership': {
+      id: '/leadership'
+      path: '/leadership'
+      fullPath: '/leadership'
+      preLoaderRoute: typeof LeadershipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing-partners': {
+      id: '/manufacturing-partners'
+      path: '/manufacturing-partners'
+      fullPath: '/manufacturing-partners'
+      preLoaderRoute: typeof ManufacturingPartnersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/therapy-segments': {
+      id: '/therapy-segments'
+      path: '/therapy-segments'
+      fullPath: '/therapy-segments'
+      preLoaderRoute: typeof TherapySegmentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  LeadershipRoute: LeadershipRoute,
+  ManufacturingPartnersRoute: ManufacturingPartnersRoute,
+  TherapySegmentsRoute: TherapySegmentsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

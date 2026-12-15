@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Company facts (contact, leaders, segments, partners) live in src/lib/site-content.ts — single source so pages stay consistent.
+- Enquiry form posts to a server function that stores rows in `enquiries` (service role, RLS on, no public policies) and emails the owner via notifyOwner — submissions must never be lost.
+- Shared header/footer render in __root.tsx; page sections use Reveal for subtle scroll-in animation.
