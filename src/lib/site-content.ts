@@ -73,7 +73,7 @@ export const leaders = [
   {
     name: "Sandeeip Cchoudhary",
     role: "Managing Director",
-    photo:"/leader-sandeeip-cchoudharya.jpg",
+    photo:"/leader-sandeeip-cchoudhary.jpg",
     bio: "Brings over five years of experience in the pharmaceutical industry, with a strong understanding of the market and a deep passion for science.",
   },
 ];
