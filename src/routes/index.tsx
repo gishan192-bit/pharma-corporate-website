@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import hero from "@/assets/hero-lab.jpg.asset.json";
 import manufacturing from "@/assets/manufacturing.jpg.asset.json";
 import { Reveal } from "@/components/site/Reveal";
 import { SectionLabel } from "@/components/site/PageHero";
@@ -46,7 +45,7 @@ function Index() {
           </div>
           <div className="animate-fade-up relative [animation-delay:200ms]">
             <div className="absolute -inset-3 rounded-3xl bg-gradient-brand opacity-20 blur-2xl" />
-            <img src={hero.url} alt="Scientist examining a vial in a modern pharmaceutical laboratory" className="relative aspect-[4/3] w-full rounded-2xl object-cover shadow-xl" width={1792} height={1008} fetchPriority="high" />
+            <img src="/images/hero-lab.jpg" alt="Scientist examining a vial in a modern pharmaceutical laboratory" className="relative aspect-[4/3] w-full rounded-2xl object-cover shadow-xl" width={1792} height={1008} fetchPriority="high" />
           </div>
         </div>
       </section>
