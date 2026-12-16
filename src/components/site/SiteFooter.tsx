@@ -9,7 +9,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-[1.3fr_1fr_1.2fr]">
         <div>
           <div className="inline-block rounded-lg bg-background p-3">
-            <img src="/images/kaaya-logo.jpg" alt="Kaaya Labs" className="h-12 w-auto" loading="lazy" />
+            <img src="/images/kaaya-logo.jpg" alt="Kaaya logo" className="h-12 w-auto" loading="lazy" />
           </div>
           <p className="mt-6 max-w-xs text-sm leading-relaxed opacity-80">
             A new-age pharmaceutical company offering high-quality, affordable and accessible therapeutics.
