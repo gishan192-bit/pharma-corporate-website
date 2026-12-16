@@ -61,19 +61,19 @@ export const leaders = [
   {
     name: "Baijnath Gupta",
     role: "Chairman",
-    photo:"/images/leader-baijnath-gupta.jpg",
+    photo:"/leader-baijnath-gupta.jpg",
     bio: "A visionary with strong business acumen and more than 30 years of experience in the metal industry. He is the driving force behind the company's strategic decisions.",
   },
   {
     name: "Devanssh Bhanushali",
     role: "Chief Executive Officer",
-    photo:"/images/leader-devanssh-bhanushali.jpg",
+    photo:"/leader-devanssh-bhanushali.jpg",
     bio: "A professional with rich experience in finance and real estate development, skilled in managing complex projects, financial resources and operations.",
   },
   {
     name: "Sandeeip Cchoudhary",
     role: "Managing Director",
-    photo:"/images/leader-sandeeip-cchoudharya.jpg",
+    photo:"/leader-sandeeip-cchoudharya.jpg",
     bio: "Brings over five years of experience in the pharmaceutical industry, with a strong understanding of the market and a deep passion for science.",
   },
 ];
