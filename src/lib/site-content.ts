@@ -32,14 +32,14 @@ export const company = {
 
 export const therapies = {
   current: [
-    { name: "Orthopaedics", icon:"/images/therapy-cardio.png", note: "Bone, joint and musculoskeletal care." },
-    { name: "Gynaecology", icon: gyn.url, note: "Therapies for women's health." },
-    { name: "CNS / Neuro", icon: neuro.url, note: "Central Nervous System therapeutics." },
+    { name: "Orthopaedics", icon:"/images/therapy-orthopaedics.png", note: "Bone, joint and musculoskeletal care." },
+    { name: "Gynaecology", icon:"/images/therapy-gynaecology.png", note: "Therapies for women's health." },
+    { name: "CNS / Neuro", icon:"/images/therapy-neuro.png", note: "Central Nervous System therapeutics." },
   ],
   upcoming: [
-    { name: "Paediatrics", icon: paed.url, note: "Medicines for children's health." },
-    { name: "Respiratory Health", icon: resp.url, note: "Care for the lungs and airways." },
-    { name: "Cardio / Diabetic", icon: cardio.url, note: "Cardiovascular and diabetes care." },
+    { name: "Paediatrics", icon:"/images/therapy-paediatrics.png", note: "Medicines for children's health." },
+    { name: "Respiratory Health", icon:"/images/therapy-respiratory.png", note: "Care for the lungs and airways." },
+    { name: "Cardio / Diabetic", icon:"/images/therapy-cardio.png", note: "Cardiovascular and diabetes care." },
   ],
 };
 
