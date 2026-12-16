@@ -33,7 +33,7 @@ function About() {
           </div>
         </Reveal>
         <Reveal delay={100}>
-          <img src={capsules.url} alt="Pharmaceutical capsules and tablets" className="aspect-[4/3] w-full rounded-2xl object-cover" width={1472} height={1104} />
+          <img src="/images/capsules.jpg" alt="Pharmaceutical capsules and tablets" className="aspect-[4/3] w-full rounded-2xl object-cover" width={1472} height={1104} />
         </Reveal>
       </section>
 
