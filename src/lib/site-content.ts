@@ -44,36 +44,36 @@ export const therapies = {
 };
 
 export const partners = [
-  { name: "Swiss Garniers Group", logo: swiss.url },
-  { name: "Ravenbhel Healthcare Pvt. Ltd.", logo: raven.url },
-  { name: "Ultra Drugs Pvt. Ltd.", logo: ultra.url },
-  { name: "Daffohils Laboratories Pvt. Ltd.", logo: daff.url },
+  { name: "Swiss Garniers Group", logo: "/images/partner-swiss-garniers.png" },
+  { name: "Ravenbhel Healthcare Pvt. Ltd.", logo: "/images/partner-ravenbhel.png" },
+  { name: "Ultra Drugs Pvt. Ltd.", logo: "/images/partner-ultra-drugs.png" },
+  { name: "Daffohils Laboratories Pvt. Ltd.", logo: "/images/partner-daffohils.png" },
 ];
 
 export const accreditations = [
-  { name: "WHO – GMP", logo: who.url, note: "" },
-  { name: "EU – GMP", logo: eu.url, note: "Accreditation under process (Swiss Garniers Group)" },
-  { name: "PIC/S – Canada", logo: canada.url, note: "" },
-  { name: "MOH – Ivory Coast", logo: ivory.url, note: "" },
+  { name: "WHO – GMP", logo:"/images/accr-who.png", note: "" },
+  { name: "EU – GMP", logo:"/images/accr-eu.png", note: "Accreditation under process (Swiss Garniers Group)" },
+  { name: "PIC/S – Canada", logo:"/images/accr-canada.png", note: "" },
+  { name: "MOH – Ivory Coast", logo:"/images/accr-ivory-coast.png", note: "" },
 ];
 
 export const leaders = [
   {
     name: "Baijnath Gupta",
     role: "Chairman",
-    photo: baijnath.url,
+    photo: "/images/leader-baijnath-gupta.jpg",
     bio: "A visionary with strong business acumen and more than 30 years of experience in the metal industry. He is the driving force behind the company's strategic decisions.",
   },
   {
     name: "Devanssh Bhanushali",
     role: "Chief Executive Officer",
-    photo: devanssh.url,
+    photo: "/images/leader-devanssh-bhanushali.jpg",
     bio: "A professional with rich experience in finance and real estate development, skilled in managing complex projects, financial resources and operations.",
   },
   {
     name: "Sandeeip Cchoudhary",
     role: "Managing Director",
-    photo: sandeeip.url,
+    photo: "/images/leader-sandeeip-cchoudharya.jpg",
     bio: "Brings over five years of experience in the pharmaceutical industry, with a strong understanding of the market and a deep passion for science.",
   },
 ];
