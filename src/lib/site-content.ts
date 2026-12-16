@@ -32,7 +32,7 @@ export const company = {
 
 export const therapies = {
   current: [
-    { name: "Orthopaedics", "/images/therapy-cardio.png", note: "Bone, joint and musculoskeletal care." },
+    { name: "Orthopaedics", icon:"/images/therapy-cardio.png", note: "Bone, joint and musculoskeletal care." },
     { name: "Gynaecology", icon: gyn.url, note: "Therapies for women's health." },
     { name: "CNS / Neuro", icon: neuro.url, note: "Central Nervous System therapeutics." },
   ],
