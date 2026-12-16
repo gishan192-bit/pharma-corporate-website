@@ -100,7 +100,7 @@ function Index() {
 
       <section className="mx-auto grid max-w-6xl items-center gap-14 px-6 py-24 md:grid-cols-2">
         <Reveal>
-          <img src={manufacturing.url} alt="Tablet manufacturing line in a cleanroom" className="aspect-[4/3] w-full rounded-2xl object-cover" loading="lazy" width={1792} height={1008} />
+          <img src="/images/manufacturing.jpg" alt="Tablet manufacturing line in a cleanroom" className="aspect-[4/3] w-full rounded-2xl object-cover" loading="lazy" width={1792} height={1008} />
         </Reveal>
         <Reveal delay={100}>
           <SectionLabel>Manufacturing</SectionLabel>
