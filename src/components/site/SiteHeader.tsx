@@ -31,7 +31,7 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6">
         <Link to="/" className="shrink-0" onClick={() => setOpen(false)}>
-          <img src={logo.url} alt="Kaaya Labs" className="h-14 w-auto" width={140} height={56} />
+          <img src="/images/kaaya-logo.png" alt="Kaaya Labs" className="h-14 w-auto" width={140} height={56} />
         </Link>
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Main">
           {navItems.map((n) => (
