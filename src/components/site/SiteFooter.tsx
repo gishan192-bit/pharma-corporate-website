@@ -1,5 +1,4 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/kaaya-logo.png.asset.json";
 import { company } from "@/lib/site-content";
 import { navItems } from "./SiteHeader";
 
