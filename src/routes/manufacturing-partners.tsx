@@ -54,7 +54,7 @@ function Partners() {
             <p className="mt-5 text-sm text-muted-foreground">* Accreditation under process (Swiss Garniers Group).</p>
           </Reveal>
           <Reveal delay={100}>
-            <img src={manufacturing.url} alt="Pharmaceutical manufacturing line in a cleanroom" className="aspect-[4/5] w-full rounded-2xl object-cover" loading="lazy" />
+            <img src= "/images/manufacturing.jpg" alt="Pharmaceutical manufacturing line in a cleanroom" className="aspect-[4/5] w-full rounded-2xl object-cover" loading="lazy" />
           </Reveal>
         </div>
       </section>
