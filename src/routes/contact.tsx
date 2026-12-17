@@ -80,7 +80,7 @@ function Contact() {
               </li>
             ))}
           </ul>
-          <p className="mt-10 text-sm text-muted-foreground">GSTIN: {company.gstin}</p>
+          <p className="mt-10 text-sm text-muted-foreground"> {company.gstin}</p>
           <div className="mt-8 overflow-hidden rounded-2xl border border-border">
             <iframe
               title="Kaaya Labs office location"
