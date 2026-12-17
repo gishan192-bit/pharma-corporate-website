@@ -19,7 +19,7 @@ import sandeeip from "@/assets/leader-sandeeip-cchoudhary.jpg.asset.json";
 export const company = {
   name: "Kaaya Labs LLP",
   tagline: "Your Health, Our Mission",
-  gstin: "",
+  gstin: "27ABCFK5667N1ZO",
   addressLines: [
     "A-222, Runwal Commercial Complex",
     "L.B.S. Road, Mulund (West)",
